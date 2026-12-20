@@ -11,17 +11,6 @@ Platform / Tools: Burp Suite Professional (Proxy, Repeater, Intruder, Collaborat
 ---
 
 ## Included Reports
-- `DVWA_Vulnerability_Report.pdf` — Broken brute-force protection on DVWA login form
-- `File_Upload_Vulnerabilities_Report.pdf` — PortSwigger File Upload labs (1–5)
-- `DocVault_Pentest_Report---Owais.pdf` — DocVault Document Management Portal (Lab 3)
-- `MedVault.pdf` — MedVault Healthcare Patient Portal (Lab 2)
-- `VulnCorp.pdf` — VulnCorp Employee Portal (04 Dec 2026)
-- `XSS_Labs_Report_Owais.pdf` — PortSwigger XSS labs (1–4)
-- `SSRF_Labs_Report -- Owais.pdf` — PortSwigger SSRF labs (1–5)
-- `CSRF_Labs_Report -- Owais.pdf` — PortSwigger CSRF labs (1–4)
-- `Access_Control_Labs_Report --- Owais.pdf` — PortSwigger Access Control & 2FA labs (1–14)
-- `SQL_Injection_Lab_Report -- Owais.pdf` — PortSwigger SQL Injection labs (1–15)
-## Included Reports
 
 | # | Report | Target / Platform | Key Focus |
 |---|--------|-------------------|-----------|
