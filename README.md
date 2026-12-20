@@ -21,6 +21,21 @@ Platform / Tools: Burp Suite Professional (Proxy, Repeater, Intruder, Collaborat
 - `CSRF_Labs_Report -- Owais.pdf` — PortSwigger CSRF labs (1–4)
 - `Access_Control_Labs_Report --- Owais.pdf` — PortSwigger Access Control & 2FA labs (1–14)
 - `SQL_Injection_Lab_Report -- Owais.pdf` — PortSwigger SQL Injection labs (1–15)
+## Included Reports
+
+| # | Report | Target / Platform | Key Focus |
+|---|--------|-------------------|-----------|
+| 1 | [DVWA Vulnerability Report](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/DVWA_Vulnerability_Report.pdf) | DVWA (`localhost:8081`) | Broken brute-force protection on login form |
+| 2 | [DVWA Report (Extra Copy)](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/DVWA...pdf) | DVWA | Additional DVWA lab report |
+| 3 | [File Upload Vulnerabilities](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/File_Upload_Vulnerabilities_Report.pdf) | PortSwigger Labs (1–5) | RCE, Content-Type/extension bypass, path traversal |
+| 4 | [DocVault Pentest Report](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/DocVault_Pentest_Report---Owais.pdf) | DocVault (Lab 3) | Directory listing, info disclosure, SQLi, XSS, session swap, file upload |
+| 5 | [MedVault Pentest Report](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/MedVault.pdf) | MedVault (Lab 2) | Outdated jQuery, missing rate limiting, session fixation, SQLi, SSRF, CSRF |
+| 6 | [VulnCorp Pentest Report](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/VulnCorp.pdf) | VulnCorp (`localhost:8880`) | Headers, SSL/TLS, IDOR, stored XSS, SQLi, blind SSRF, file upload |
+| 7 | [Access Control & 2FA Labs](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/Access_Control_Labs_Report%20---%20Owais.pdf) | PortSwigger Labs (1–14) | Privilege escalation, IDOR, header bypasses, 2FA logic flaws |
+| 8 | [CSRF Labs](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/CSRF_Labs_Report%20--%20Owais.pdf) | PortSwigger Labs (1–4) | Token validation, non-session cookie tying, Referer bypasses |
+| 9 | [SQL Injection Labs](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/SQL_Injection_Lab_Report%20--%20Owais.pdf) | PortSwigger Labs (1–15) | Auth bypass, UNION extraction, blind boolean/error/time-based SQLi |
+| 10 | [Pentester Labs Report](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/Pentester_Labs_Report%20--%20Owais.pdf) | PentesterLab | Reconnaissance / lab exercises |
+| 11 | [PortSwigger Lab Report](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/PortSwigger_Lab_Report_Owais.pdf) | PortSwigger Academy | Additional PortSwigger lab documentation |
 
 ---
 
