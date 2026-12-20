@@ -139,21 +139,3 @@ Platform / Tools: Burp Suite Professional (Proxy, Repeater, Intruder, Collaborat
 14. 2FA broken logic (`verify=carlos` cookie + Intruder 4-digit brute force).
 
 ---
-
-## 10. PortSwigger SQL Injection Labs (1–15)
-1. Hidden data in `WHERE` clause (`Gifts'OR'1'='1`).
-2. Authentication bypass (`administrator'--`).
-3. Oracle version (`ORDER BY`, `UNION SELECT banner, NULL FROM v$version--`).
-4. MySQL/MSSQL version (`UNION SELECT @@version, NULL#`).
-5. Non-Oracle schema enumeration (`information_schema.tables` / `columns`).
-6. Oracle schema enumeration (`ALL_TABLES` / `ALL_TAB_COLUMNS`).
-7. Column count via `UNION SELECT NULL, NULL, NULL--`.
-8. Text column discovery (`UNION SELECT NULL, 'et4rHy', NULL--`).
-9. Cross-table extraction (`UNION SELECT username, password FROM users--`).
-10. Single-column concatenation (`username || ':' || password`).
-11. Boolean-based blind SQLi on `TrackingId` (`LENGTH`, `SUBSTRING`, `"Welcome back"`).
-12. Error-based blind SQLi (`CASE WHEN ... TO_CHAR(1/0)`).
-13. Visible error-based SQLi (`CAST(... AS int)`).
-14. Time-based blind SQLi (`pg_sleep(10)`).
-15. Conditional time-based extraction (`CASE WHEN ... pg_sleep(5)`).
-```[cite: 1, 8, 17, 25, 36, 57, 62, 71, 78, 97]
