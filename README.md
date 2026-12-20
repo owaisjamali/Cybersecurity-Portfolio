@@ -9,7 +9,6 @@ Platform / Tools: Burp Suite Professional (Proxy, Repeater, Intruder, Collaborat
 > Educational / authorized lab testing only. All targets tested were local lab containers or PortSwigger Web Security Academy instances.
 
 ---
-**Table of Contents
 **## Included Reports
 
 | # | Report | Target / Platform | Key Focus |
