@@ -36,6 +36,8 @@ Platform / Tools: Burp Suite Professional (Proxy, Repeater, Intruder, Collaborat
 | 9 | [SQL Injection Labs](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/SQL_Injection_Lab_Report%20--%20Owais.pdf) | PortSwigger Labs (1–15) | Auth bypass, UNION extraction, blind boolean/error/time-based SQLi |
 | 10 | [Pentester Labs Report](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/Pentester_Labs_Report%20--%20Owais.pdf) | PentesterLab | Reconnaissance / lab exercises |
 | 11 | [PortSwigger Lab Report](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/PortSwigger_Lab_Report_Owais.pdf) | PortSwigger Academy | Additional PortSwigger lab documentation |
+| 12 | [SSRF Labs](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/SSRF_Labs_Report%20--%20Owais.pdf) | PortSwigger Labs (1–5) | Local/back-end SSRF, filter bypasses, blind OOB callbacks |
+| 13 | [XSS Labs](https://github.com/owaisjamali/Cybersecurity-Portfolio/blob/main/XSS_Labs_Report_Owais.pdf) | PortSwigger Labs (1–4) | Reflected HTML/JS/attribute bypasses, stored anchor XSS |
 
 ---
 
